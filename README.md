@@ -97,6 +97,11 @@ hariç); test, arayüz ve örnek çıkarım için ek indirme gerekmez.
 Depoda kod, yapılandırmalar, deney kayıtları, sonuçlar ve rapor bulunur; model ağırlıkları ve videolar (`*.pt`,
 `*.mp4`) boyut nedeniyle depoya değil, deponun **Releases → v1.0** ekine konmuştur. Klonladıktan sonra:
 
+[v1.0 dosyalarını indir](https://github.com/jesusamaisa/bm439-futbol-mac-analizi/releases/tag/v1.0) · [SHA-256 listeleri](release/v1.0/)
+
+Tek paket için `BilgisayarliGoru_teslim.zip` dosyasını indirin. Deneyleri tekrarlamak için ek `.pt` dosyalarını `weights/` klasörüne koyun.
+İndirmeyi doğrulamak için PowerShell'de örneğin `Get-FileHash weights/bgoru_G1_ft1280_gsr.pt` çıktısını `model.sha256` ile karşılaştırın.
+
 | Release dosyası | Konulacağı yer | Gerekli mi |
 |---|---|---|
 | `bgoru_G1_ft1280_gsr.pt` (son sistem dedektörü) | `weights/` | Evet |
