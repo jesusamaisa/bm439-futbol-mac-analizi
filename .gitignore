@@ -35,3 +35,6 @@ report/_tmp*
 ~$*
 .claude/
 .venv/
+
+# Local staging directory for GitHub Releases
+/BilgisayarliGoru_release_v1/
