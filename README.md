@@ -7,6 +7,20 @@ ayrılması ve her oyuncu için **karakter kartı** üretimi yapan uçtan uca si
 BM439 Bilgisayarlı Görme dersi projesidir. Tüm adımlar için [ADIMLAR.md](ADIMLAR.md), rapor için
 [report/rapor.pdf](report/rapor.pdf) dosyasına bakın.
 
+![Oyuncu takip numaraları, hakem, top hâkimiyeti ve taktik harita ile maç analizi](results/figures/demo_frame.jpg)
+
+Bu karede Takım B’nin top hâkimiyeti %72. Oyuncuların altındaki sayılar takip kimliklerini, sağ alttaki harita ise sahadaki konumlarını gösteriyor.
+
+[Anlatımlı demoyu indir (MP4, 25 MB)](https://github.com/jesusamaisa/bm439-futbol-mac-analizi/releases/download/v1.0/gosterim_videosu_anlatimli.mp4) · [Kurulum](#kurulum) · [Modeller ve teslim paketi](https://github.com/jesusamaisa/bm439-futbol-mac-analizi/releases/tag/v1.0)
+
+## Oyuncu profilleri
+
+İlk taktik kamera demosunda takip edilen üç oyuncunun kartlarını karşılaştırabilirsiniz. [Profil haritası](demo/kartlar/taktik_demo1_profil_haritasi.png) tüm oyuncuların sahadaki dağılımını gösterir.
+
+| Oyuncu 3 | Oyuncu 14 | Oyuncu 25 |
+|:---:|:---:|:---:|
+| ![3 numaralı iz için profil kartı](demo/kartlar/taktik_demo1_kart_3.png) | ![14 numaralı iz için profil kartı](demo/kartlar/taktik_demo1_kart_14.png) | ![25 numaralı iz için profil kartı](demo/kartlar/taktik_demo1_kart_25.png) |
+
 <!-- SONUCLAR -->
 ## Ölçülen sonuçlar (test kümesi)
 
